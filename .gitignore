@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Machine Learning models
+models/*.pkl
+models/*.joblib
+
+# Dataset cache
+data/raw/
+data/processed/
+
+# Reports generated locally
+reports/*.json
+reports/*.csv
+reports/*.png
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
